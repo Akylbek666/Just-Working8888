@@ -1,0 +1,25 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database files
+*.sqlite3
+db.sqlite3
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Nested repo/project
+SU-IT-TEST/
